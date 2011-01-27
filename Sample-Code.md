@@ -1,6 +1,3 @@
-#summary Sample code list
-
-
 == Basic Example ==
 {{{
 $cache = new MemcachedArrayObject(array("127.0.0.1:11211"));
