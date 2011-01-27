@@ -1,6 +1,6 @@
-# Basic Example
-# Basic Example
 
+
+# Basic Example
     $cache = new MemcachedArrayObject(array("127.0.0.1:11211"));
     $cache["Key"] = "Value";
     echo $cache["Key"];
